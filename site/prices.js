@@ -1,5 +1,5 @@
 window.XMK_PRICES = {
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-29",
   "brands": [
     "苹果 iPhone",
     "安卓手机",
@@ -505,19 +505,19 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "256GB",
-          "good": 9250
+          "good": 9000
         },
         {
           "storage": "512GB",
-          "good": 10900
+          "good": 10600
         },
         {
           "storage": "1TB",
-          "good": 12300
+          "good": 12000
         },
         {
           "storage": "2TB",
-          "good": 12800
+          "good": 12500
         }
       ]
     },
@@ -527,19 +527,19 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "256GB",
-          "good": 8100
+          "good": 7900
         },
         {
           "storage": "512GB",
-          "good": 9550
+          "good": 9400
         },
         {
           "storage": "1TB",
-          "good": 11500
+          "good": 11350
         },
         {
           "storage": "2TB",
-          "good": 12000
+          "good": 11850
         }
       ]
     },
@@ -1785,19 +1785,19 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 4750
+          "good": 4550
         },
         {
           "storage": "12+512GB",
-          "good": 5550
+          "good": 5300
         },
         {
           "storage": "16+512GB",
-          "good": 6100
+          "good": 5850
         },
         {
           "storage": "16+1TB",
-          "good": 6800
+          "good": 6350
         }
       ]
     },
@@ -1807,19 +1807,19 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 3950
+          "good": 3450
         },
         {
           "storage": "12+512GB",
-          "good": 4850
+          "good": 4350
         },
         {
           "storage": "16+512GB",
-          "good": 5650
+          "good": 5050
         },
         {
           "storage": "16+1TB",
-          "good": 6300
+          "good": 5650
         }
       ]
     },
@@ -1829,15 +1829,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+512GB",
-          "good": 3850
+          "good": 3550
         },
         {
           "storage": "16+512GB",
-          "good": 4150
+          "good": 3850
         },
         {
           "storage": "16+1TB",
-          "good": 4650
+          "good": 4350
         }
       ]
     },
@@ -1927,15 +1927,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+256GB",
-          "good": 15700
+          "good": 15300
         },
         {
           "storage": "16+512GB",
-          "good": 17200
+          "good": 16800
         },
         {
           "storage": "16+1TB",
-          "good": 18612
+          "good": 18312
         }
       ]
     },
@@ -1945,15 +1945,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+256GB",
-          "good": 7900
+          "good": 7300
         },
         {
           "storage": "16+512GB",
-          "good": 8700
+          "good": 8100
         },
         {
           "storage": "16+1TB",
-          "good": 9500
+          "good": 8900
         }
       ]
     },
@@ -1963,11 +1963,11 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 7100
+          "good": 6900
         },
         {
           "storage": "12+512GB",
-          "good": 7600
+          "good": 7400
         }
       ]
     },
@@ -1991,19 +1991,19 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 3850
+          "good": 3650
         },
         {
           "storage": "12+512GB",
-          "good": 4150
+          "good": 3950
         },
         {
           "storage": "16+512GB",
-          "good": 4450
+          "good": 4250
         },
         {
           "storage": "16+1TB",
-          "good": 5000
+          "good": 4800
         }
       ]
     },
@@ -2013,19 +2013,19 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 3050
+          "good": 2850
         },
         {
           "storage": "12+512GB",
-          "good": 3200
+          "good": 3000
         },
         {
           "storage": "16+512GB",
-          "good": 3350
+          "good": 3100
         },
         {
           "storage": "16+1TB",
-          "good": 3650
+          "good": 3400
         }
       ]
     },
@@ -2035,11 +2035,11 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 3000
+          "good": 2350
         },
         {
           "storage": "12+512GB",
-          "good": 3400
+          "good": 2500
         },
         {
           "storage": "16+512GB",
@@ -2065,7 +2065,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+512GB",
-          "good": 6700
+          "good": 6400
         },
         {
           "storage": "16+1TB",
@@ -2145,15 +2145,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 8800
+          "good": 8600
         },
         {
           "storage": "12+512GB",
-          "good": 10100
+          "good": 9900
         },
         {
           "storage": "16+1TB",
-          "good": 12000
+          "good": 11800
         }
       ]
     },
@@ -2163,15 +2163,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 7800
+          "good": 7600
         },
         {
           "storage": "12+512GB",
-          "good": 9000
+          "good": 8800
         },
         {
           "storage": "16+1TB",
-          "good": 11000
+          "good": 10800
         }
       ]
     },
@@ -2195,15 +2195,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 5300
+          "good": 5100
         },
         {
           "storage": "12+512GB",
-          "good": 5800
+          "good": 5600
         },
         {
           "storage": "16+1TB",
-          "good": 6400
+          "good": 6200
         }
       ]
     },
@@ -2391,7 +2391,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+1TB",
-          "good": 8300
+          "good": 8000
         }
       ]
     },
@@ -2495,15 +2495,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 5300
+          "good": 5000
         },
         {
           "storage": "12+512GB",
-          "good": 5700
+          "good": 5300
         },
         {
           "storage": "16+1TB",
-          "good": 6700
+          "good": 6200
         }
       ]
     },
@@ -2633,7 +2633,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "8+512GB",
-          "good": 2300
+          "good": 2100
         }
       ]
     },
@@ -2643,7 +2643,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "8+256GB",
-          "good": 2200
+          "good": 2000
         },
         {
           "storage": "12+256GB",
@@ -3093,15 +3093,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+256GB",
-          "good": 5900
+          "good": 5700
         },
         {
           "storage": "16+512GB",
-          "good": 6400
+          "good": 6200
         },
         {
           "storage": "16+1TB",
-          "good": 6900
+          "good": 6700
         }
       ]
     },
@@ -3123,7 +3123,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+1TB",
-          "good": 5100
+          "good": 4900
         }
       ]
     },
@@ -3219,11 +3219,11 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+512GB",
-          "good": 2400
+          "good": 2250
         },
         {
           "storage": "16+1TB",
-          "good": 2550
+          "good": 2400
         }
       ]
     },
@@ -3233,15 +3233,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+256GB",
-          "good": 1600
+          "good": 1450
         },
         {
           "storage": "16+512GB",
-          "good": 1800
+          "good": 1600
         },
         {
           "storage": "16+1TB",
-          "good": 2000
+          "good": 1800
         }
       ]
     },
@@ -3329,7 +3329,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+512GB",
-          "good": 3000
+          "good": 2800
         },
         {
           "storage": "12+1TB",
@@ -3337,7 +3337,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+1TB",
-          "good": 3300
+          "good": 3000
         }
       ]
     },
@@ -3379,15 +3379,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+512GB",
-          "good": 2000
+          "good": 1800
         },
         {
           "storage": "16+512GB",
-          "good": 2100
+          "good": 1900
         },
         {
           "storage": "16+1TB",
-          "good": 2300
+          "good": 2100
         }
       ]
     },
@@ -3397,15 +3397,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+512GB",
-          "good": 2000
+          "good": 1800
         },
         {
           "storage": "12+1TB",
-          "good": 2050
+          "good": 1850
         },
         {
           "storage": "16+1TB",
-          "good": 2150
+          "good": 1950
         }
       ]
     },
@@ -3415,11 +3415,11 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 1750
+          "good": 1550
         },
         {
           "storage": "12+512GB",
-          "good": 1900
+          "good": 1700
         }
       ]
     },
@@ -3625,11 +3625,11 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+512GB",
-          "good": 6000
+          "good": 5300
         },
         {
           "storage": "16+1TB",
-          "good": 7300
+          "good": 6400
         }
       ]
     },
@@ -3723,11 +3723,11 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+512GB",
-          "good": 6350
+          "good": 5800
         },
         {
           "storage": "16+1TB",
-          "good": 7950
+          "good": 6950
         }
       ]
     },
@@ -3737,7 +3737,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 4100
+          "good": 3850
         },
         {
           "storage": "12+512GB",
@@ -3829,11 +3829,11 @@ window.XMK_PRICES = {
         },
         {
           "storage": "12+512GB",
-          "good": 2250
+          "good": 2050
         },
         {
           "storage": "16+512GB",
-          "good": 2450
+          "good": 2250
         }
       ]
     },
@@ -3861,7 +3861,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "12+512GB",
-          "good": 2350
+          "good": 2150
         },
         {
           "storage": "16+512GB",
@@ -4257,7 +4257,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+1TB",
-          "good": 7900
+          "good": 7000
         }
       ]
     },
@@ -4281,7 +4281,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+1TB",
-          "good": 4850
+          "good": 4600
         }
       ]
     },
@@ -4291,7 +4291,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+512GB",
-          "good": 3000
+          "good": 2800
         }
       ]
     },
@@ -4301,7 +4301,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 1250
+          "good": 1050
         }
       ]
     },
@@ -4335,7 +4335,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+1TB",
-          "good": 5900
+          "good": 5700
         }
       ]
     },
@@ -4345,7 +4345,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+1TB",
-          "good": 6000
+          "good": 5800
         }
       ]
     },
@@ -4355,7 +4355,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+1TB",
-          "good": 6850
+          "good": 6300
         }
       ]
     },
@@ -4477,7 +4477,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 1350
+          "good": 1750
         }
       ]
     },
@@ -4577,15 +4577,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 2550
+          "good": 2300
         },
         {
           "storage": "12+512GB",
-          "good": 2800
+          "good": 2540
         },
         {
           "storage": "16+512GB",
-          "good": 3000
+          "good": 2700
         }
       ]
     },
@@ -4595,11 +4595,11 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 2050
+          "good": 1800
         },
         {
           "storage": "16+512GB",
-          "good": 2600
+          "good": 2300
         }
       ]
     },
@@ -4613,15 +4613,15 @@ window.XMK_PRICES = {
         },
         {
           "storage": "12+512GB",
-          "good": 2150
+          "good": 1950
         },
         {
           "storage": "16+512GB",
-          "good": 2350
+          "good": 2050
         },
         {
           "storage": "16+1TB",
-          "good": 2700
+          "good": 2300
         }
       ]
     },
@@ -4631,7 +4631,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 1900
+          "good": 1700
         },
         {
           "storage": "12+512GB",
@@ -4639,11 +4639,11 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+512GB",
-          "good": 2250
+          "good": 2050
         },
         {
           "storage": "16+1TB",
-          "good": 2500
+          "good": 2300
         }
       ]
     },
@@ -4653,7 +4653,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 1800
+          "good": 1550
         },
         {
           "storage": "12+512GB",
@@ -4779,7 +4779,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 1050
+          "good": 800
         }
       ]
     },
@@ -5545,7 +5545,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+1TB",
-          "good": 6500
+          "good": 6300
         }
       ]
     },
@@ -5555,7 +5555,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+1TB",
-          "good": 5750
+          "good": 5550
         }
       ]
     },
@@ -5577,7 +5577,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+1TB",
-          "good": 3700
+          "good": 3400
         }
       ]
     },
@@ -5737,7 +5737,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 1250
+          "good": 1000
         }
       ]
     },
@@ -6173,7 +6173,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+1TB",
-          "good": 10200
+          "good": 10000
         }
       ]
     },
@@ -6187,7 +6187,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+1TB",
-          "good": 4950
+          "good": 4700
         }
       ]
     },
@@ -6197,15 +6197,19 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 2700
+          "good": 2500
         },
         {
           "storage": "12+512GB",
-          "good": 3050
+          "good": 2850
         },
         {
           "storage": "16+512GB",
           "good": 3300
+        },
+        {
+          "storage": "16+1TB",
+          "good": 3100
         }
       ]
     },
