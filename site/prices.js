@@ -1775,7 +1775,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+1TB",
-          "good": 9700
+          "good": 9500
         }
       ]
     },
@@ -1829,11 +1829,11 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+512GB",
-          "good": 3550
+          "good": 3800
         },
         {
           "storage": "16+512GB",
-          "good": 3850
+          "good": 4100
         },
         {
           "storage": "16+1TB",
@@ -1847,7 +1847,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+512GB",
-          "good": 3300
+          "good": 3500
         },
         {
           "storage": "16+512GB",
@@ -1855,7 +1855,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+1TB",
-          "good": 3850
+          "good": 4100
         }
       ]
     },
@@ -2057,7 +2057,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 5300
+          "good": 5100
         },
         {
           "storage": "12+512GB",
@@ -2069,7 +2069,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+1TB",
-          "good": 7100
+          "good": 6800
         }
       ]
     },
@@ -2087,7 +2087,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+512GB",
-          "good": 5100
+          "good": 4900
         }
       ]
     },
@@ -5545,7 +5545,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+1TB",
-          "good": 6300
+          "good": 6500
         }
       ]
     },
@@ -5555,7 +5555,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "16+1TB",
-          "good": 5550
+          "good": 5750
         }
       ]
     },
@@ -6237,7 +6237,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "16+1TB",
-          "good": 3400
+          "good": 3100
         }
       ]
     },
@@ -6365,7 +6365,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+256GB",
-          "good": 1000
+          "good": 800
         }
       ]
     },
