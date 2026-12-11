@@ -2555,7 +2555,7 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "12+512GB",
-          "good": 3000
+          "good": 2800
         }
       ]
     },
