@@ -1,5 +1,5 @@
 window.XMK_PRICES = {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-11",
   "brands": [
     "苹果 iPhone",
     "安卓手机",
@@ -513,11 +513,11 @@ window.XMK_PRICES = {
         },
         {
           "storage": "1TB",
-          "good": 12000
+          "good": 11700
         },
         {
           "storage": "2TB",
-          "good": 12500
+          "good": 12200
         }
       ]
     },
@@ -639,7 +639,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "512GB",
-          "good": 5200
+          "good": 5500
         },
         {
           "storage": "1TB",
@@ -661,7 +661,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "512GB",
-          "good": 4600
+          "good": 4850
         },
         {
           "storage": "1TB",
@@ -773,11 +773,11 @@ window.XMK_PRICES = {
         },
         {
           "storage": "256GB",
-          "good": 3000
+          "good": 2750
         },
         {
           "storage": "512GB",
-          "good": 3150
+          "good": 3000
         }
       ]
     },
@@ -795,7 +795,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "512GB",
-          "good": 2850
+          "good": 2650
         }
       ]
     },
@@ -813,11 +813,11 @@ window.XMK_PRICES = {
         },
         {
           "storage": "512GB",
-          "good": 3350
+          "good": 3200
         },
         {
           "storage": "1TB",
-          "good": 3550
+          "good": 3300
         }
       ]
     },
@@ -947,15 +947,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "128GB",
-          "good": 1250
+          "good": 1150
         },
         {
           "storage": "256GB",
-          "good": 1450
+          "good": 1350
         },
         {
           "storage": "512GB",
-          "good": 1650
+          "good": 1450
         }
       ]
     },
@@ -965,15 +965,15 @@ window.XMK_PRICES = {
       "variants": [
         {
           "storage": "128GB",
-          "good": 1950
+          "good": 1750
         },
         {
           "storage": "256GB",
-          "good": 2000
+          "good": 1800
         },
         {
           "storage": "512GB",
-          "good": 2100
+          "good": 1900
         }
       ]
     },
@@ -1009,7 +1009,7 @@ window.XMK_PRICES = {
         },
         {
           "storage": "256GB",
-          "good": 1200
+          "good": 800
         }
       ]
     },
